@@ -1,0 +1,208 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Neon Blaster Support</title>
+  <meta name="description" content="Support information for Neon Blaster, a retro arcade space shooter.">
+  <style>
+    :root {
+      color-scheme: dark;
+      --bg: #080913;
+      --panel: #111528;
+      --line: rgba(127, 231, 255, 0.22);
+      --text: #eef7ff;
+      --muted: #aebbd1;
+      --cyan: #7fe7ff;
+      --pink: #ff78ce;
+      --gold: #ffd166;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      min-height: 100vh;
+      background: #080913;
+      color: var(--text);
+      font-family: Arial, Helvetica, sans-serif;
+      line-height: 1.6;
+    }
+
+    a {
+      color: var(--cyan);
+    }
+
+    .hero {
+      position: relative;
+      min-height: 64vh;
+      display: grid;
+      align-items: end;
+      overflow: hidden;
+      border-bottom: 1px solid var(--line);
+    }
+
+    .hero::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background:
+        linear-gradient(180deg, rgba(8, 9, 19, 0.28), rgba(8, 9, 19, 0.94)),
+        linear-gradient(90deg, rgba(8, 9, 19, 0.9), rgba(8, 9, 19, 0.25)),
+        url("assets/neon-blaster-support.png") center / cover no-repeat;
+      transform: scale(1.02);
+    }
+
+    .hero-inner {
+      position: relative;
+      width: min(1080px, calc(100% - 32px));
+      margin: 0 auto;
+      padding: 72px 0 44px;
+    }
+
+    .eyebrow {
+      margin: 0 0 10px;
+      color: var(--cyan);
+      font-size: 0.78rem;
+      font-weight: 700;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+    }
+
+    h1 {
+      margin: 0;
+      max-width: 760px;
+      font-size: clamp(2.25rem, 7vw, 5.4rem);
+      line-height: 0.95;
+      letter-spacing: 0;
+    }
+
+    .lead {
+      max-width: 620px;
+      margin: 18px 0 0;
+      color: #d9e7ff;
+      font-size: clamp(1rem, 2vw, 1.24rem);
+    }
+
+    main {
+      width: min(1080px, calc(100% - 32px));
+      margin: 0 auto;
+      padding: 34px 0 54px;
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 16px;
+      margin-bottom: 18px;
+    }
+
+    .section {
+      padding: 22px;
+      background: var(--panel);
+      border: 1px solid var(--line);
+      border-radius: 8px;
+    }
+
+    .section h2 {
+      margin: 0 0 10px;
+      color: var(--gold);
+      font-size: 1.24rem;
+      letter-spacing: 0;
+    }
+
+    .section p,
+    .section ul {
+      margin: 0;
+      color: var(--muted);
+    }
+
+    .section ul {
+      padding-left: 20px;
+    }
+
+    .wide {
+      margin-top: 16px;
+    }
+
+    .contact {
+      display: inline-block;
+      margin-top: 14px;
+      padding: 10px 14px;
+      color: #06111a;
+      background: var(--cyan);
+      border-radius: 6px;
+      font-weight: 700;
+      text-decoration: none;
+    }
+
+    footer {
+      padding: 24px 0 38px;
+      color: #8592aa;
+      text-align: center;
+      border-top: 1px solid var(--line);
+    }
+
+    footer p {
+      margin: 4px 0;
+    }
+
+    @media (max-width: 760px) {
+      .hero {
+        min-height: 58vh;
+      }
+
+      .grid {
+        grid-template-columns: 1fr;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header class="hero">
+    <div class="hero-inner">
+      <p class="eyebrow">Support</p>
+      <h1>Neon Blaster</h1>
+      <p class="lead">Help, contact information, and basic troubleshooting for the retro arcade space shooter.</p>
+    </div>
+  </header>
+
+  <main>
+    <div class="grid">
+      <section class="section">
+        <h2>Contact</h2>
+        <p>Need help with Neon Blaster? Send a short message with your device model, platform, and what happened.</p>
+        <a class="contact" href="mailto:eivind@almvikbrannvern.no?subject=Neon%20Blaster%20Support">Email support</a>
+      </section>
+
+      <section class="section">
+        <h2>Game Info</h2>
+        <p>Neon Blaster is a fast-paced retro arcade shooter with neon visuals, boss battles, upgrades, and high-score chasing.</p>
+      </section>
+
+      <section class="section">
+        <h2>Privacy</h2>
+        <p>Read how Neon Blaster handles basic app data, purchases, and support requests.</p>
+        <p><a href="privacy.html">Open privacy policy</a></p>
+      </section>
+    </div>
+
+    <section class="section wide">
+      <h2>Troubleshooting</h2>
+      <ul>
+        <li>If sound is missing, open Settings in the game and check Music and SFX volume.</li>
+        <li>If an in-app purchase does not appear immediately, restart the game and make sure you are signed in with the same store account.</li>
+        <li>If the game does not start correctly, close it fully, update to the latest version, and try again.</li>
+        <li>For purchase issues, include your platform and approximate purchase time when contacting support. Do not send full payment card details.</li>
+      </ul>
+    </section>
+  </main>
+
+  <footer>
+    <p>Neon Blaster</p>
+    <p>&copy; 2026 Almvik Brannvernservice AS</p>
+  </footer>
+</body>
+</html>
